@@ -1,0 +1,51 @@
+h1, h2 {
+    font-family: "Orbitron", sans-serif;
+}
+
+p {
+    font-family: "Saira", sans-serif;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 60px;
+}
+
+.player1, .player2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container img {
+    width: 50%;
+}
+
+.roll-dice {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+button {
+    padding: 5px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+}
